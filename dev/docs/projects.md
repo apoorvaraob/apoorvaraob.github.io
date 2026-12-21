@@ -2,71 +2,56 @@
 title: Projects
 ---
 
-# Featured Projects
+# Selected Case Studies
 
-## Geocode Verification System
+## Human-in-the-Loop Oversight for Compliance AI
 <div class="project-card">
     <div class="project-content">
-        <h3>Overview</h3>
-        <p>An AI-powered verification system using AWS Bedrock Agents for validating location data.</p>
-        
-        <h3>Key Features</h3>
+        <h3>Problem</h3>
+        <p>AI-driven compliance automation only earns adoption if security-sensitive customers can trust it to run autonomously — without a human rubber-stamping every decision or, worse, being bypassed entirely.</p>
+
+        <h3>Approach</h3>
         <ul>
-            <li>Multi-API integration (Bing, ESRI, HereMaps) via AWS Bedrock Agents</li>
-            <li>96% accuracy and 86% recall on groundtruth data</li>
-            <li>Robust security measures for sensitive location data</li>
-            <li>Scalable architecture for large-scale batch processing</li>
+            <li>Designed human intervention as a <em>calibrated control</em> rather than a catch-all — instrumenting override rates, disagreement patterns, and error categories against explicit thresholds</li>
+            <li>Built the framework to systematically reduce human review as model confidence grows, keeping a verifiable audit trail at every step</li>
+            <li>Partnered across SWE, security, TPM, and compliance to translate AWS security posture into regulator-ready evidence</li>
         </ul>
-        
+
+        <h3>Outcome</h3>
+        <ul>
+            <li>Auditable trust in autonomous operation for AWS's most security-sensitive customers</li>
+            <li>Reduced manual compliance burden across a 40+ person organization</li>
+        </ul>
+
         <h3>Technologies</h3>
         <div class="tech-stack">
-            <span class="tech-tag">AWS Bedrock</span>
-            <span class="tech-tag">Python</span>
-            <span class="tech-tag">REST APIs</span>
-            <span class="tech-tag">GIS</span>
+            <span class="tech-tag">Agentic AI</span>
+            <span class="tech-tag">MCP</span>
+            <span class="tech-tag">Model Evaluation</span>
+            <span class="tech-tag">Compliance Automation</span>
         </div>
     </div>
 </div>
 
-## Computer Vision Annotation Tool
+## SmartSifting — Model Training Accelerator
 <div class="project-card">
     <div class="project-content">
-        <h3>Overview</h3>
-        <p>Mentored and provided architectural oversight for the enhancement of CVAT (Computer Vision Annotation Tool) for Prime Air data annotations with human-in-the-loop workflows.</p>
-        
-        <h3>Leadership & Mentorship</h3>
-        <ul>
-            <li>Provided technical mentorship and architectural guidance to the lead developer</li>
-            <li>Reviewed and guided the implementation of human-in-the-loop workflows</li>
-            <li>Oversaw user acceptance testing strategy and execution</li>
-            <li>Advised on performance optimization approaches for large-scale data processing</li>
-            <li>Directed UI/UX improvements to enhance annotator productivity</li>
-        </ul>
-        
-        <h3>Technologies</h3>
-        <div class="tech-stack">
-            <span class="tech-tag">CVAT</span>
-            <span class="tech-tag">Python</span>
-            <span class="tech-tag">Computer Vision</span>
-            <span class="tech-tag">React</span>
-        </div>
-    </div>
-</div>
+        <h3>Problem</h3>
+        <p>Training large models on SageMaker is slow and expensive. Teams needed a way to cut compute cost without sacrificing model quality — and a credible story to adopt it.</p>
 
-## SmartSifting - Model Training Accelerator
-<div class="project-card">
-    <div class="project-content">
-        <h3>Overview</h3>
-        <p>A model training accelerator library achieving 35% efficiency gains in AWS SageMaker Deep Learning Container.</p>
-        
-        <h3>Key Achievements</h3>
+        <h3>Approach</h3>
         <ul>
-            <li>Led product development and strategy</li>
-            <li>Collaborated with AWS customers during private beta</li>
-            <li>Created comprehensive documentation including whitepapers and technical guides</li>
-            <li>Successfully integrated with AWS Sagemaker Deep Learning Container</li>
+            <li>Co-led product development and strategy for the training-accelerator library</li>
+            <li>Ran a private beta with major AWS customers and folded their feedback into the roadmap</li>
+            <li>Drove the external narrative through whitepapers and technical guides ahead of launch</li>
         </ul>
-        
+
+        <h3>Outcome</h3>
+        <ul>
+            <li>Up to <strong>35% reduction</strong> in model training cost</li>
+            <li>Launched inside the AWS SageMaker Deep Learning Containers</li>
+        </ul>
+
         <h3>Technologies</h3>
         <div class="tech-stack">
             <span class="tech-tag">Python</span>
@@ -77,144 +62,58 @@ title: Projects
     </div>
 </div>
 
-## Inverse Text Normalization System
+## Geocode Verification with Bedrock Agents
 <div class="project-card">
     <div class="project-content">
-        <h3>Overview</h3>
-        <p>A web application for converting spoken text to written forms with search keyword identification.</p>
-        
-        <h3>Features</h3>
+        <h3>Problem</h3>
+        <p>Last Mile Analytics needed auditor-grade verification of location data at scale — a task that was manual, slow, and hard to trust.</p>
+
+        <h3>Approach</h3>
         <ul>
-            <li>RESTful API design for seamless integration</li>
-            <li>Multi-vertical business keyword identification</li>
-            <li>Scalable AWS infrastructure deployment</li>
-            <li>High-performance text processing engine</li>
+            <li>Prototyped an agentic workflow on AWS Bedrock Agents that mirrors how a human auditor verifies an address</li>
+            <li>Integrated multiple external sources (Bing, ESRI, HereMaps) for cross-validation</li>
+            <li>Benchmarked against curated ground-truth data to tune precision and recall</li>
         </ul>
-        
+
+        <h3>Outcome</h3>
+        <ul>
+            <li><strong>96% accuracy</strong> and <strong>86% recall</strong> on curated ground truth in the initial phase</li>
+        </ul>
+
         <h3>Technologies</h3>
         <div class="tech-stack">
-            <span class="tech-tag">NLP</span>
-            <span class="tech-tag">AWS</span>
+            <span class="tech-tag">AWS Bedrock</span>
             <span class="tech-tag">Python</span>
             <span class="tech-tag">REST APIs</span>
+            <span class="tech-tag">GIS</span>
         </div>
     </div>
 </div>
 
-<style>
-.project-card {
-    background: white;
-    border-radius: 8px;
-    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
-    margin: 2rem 0;
-    padding: 2rem;
-    transition: transform 0.2s, box-shadow 0.2s;
-}
+## Prime Air Data Annotation Tooling
+<div class="project-card">
+    <div class="project-content">
+        <h3>Problem</h3>
+        <p>Prime Air needed faster, higher-quality data annotation with human oversight built in — not a black box.</p>
 
-.project-card:hover {
-    transform: translateY(-2px);
-    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
-}
+        <h3>Approach</h3>
+        <ul>
+            <li>Owned the product cycle: ran discovery, then prototyped in the CV Annotation Tool (CVAT) and SageMaker Ground Truth</li>
+            <li>Designed human-in-the-loop workflows and validated them directly with annotators</li>
+            <li>Guided UI/UX and performance improvements for large-scale processing</li>
+        </ul>
 
-.project-content h3 {
-    color: var(--primary-color);
-    margin: 1rem 0 0.5rem 0;
-    font-size: 1.5rem;
-}
+        <h3>Outcome</h3>
+        <ul>
+            <li>Improved annotation throughput and quality for downstream model training</li>
+        </ul>
 
-.project-content p {
-    font-size: 1rem;
-    line-height: 1.6;
-    margin-bottom: 1rem;
-}
-
-.project-content ul {
-    list-style-type: none;
-    padding: 0;
-}
-
-.project-content li {
-    margin: 0.75rem 0;
-    padding-left: 1.5rem;
-    position: relative;
-    font-size: 1rem;
-    line-height: 1.5;
-}
-
-.project-content li::before {
-    content: '•';
-    position: absolute;
-    left: 0;
-    color: var(--primary-color);
-}
-
-.tech-stack {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.5rem;
-    margin-top: 1rem;
-}
-
-.tech-tag {
-    background: var(--section-bg-color);
-    color: var(--primary-color);
-    padding: 0.25rem 0.75rem;
-    border-radius: 16px;
-    font-size: 0.9rem;
-}
-
-/* Mobile Responsive Styles */
-@media (max-width: 768px) {
-    .project-card {
-        padding: 1.25rem;
-        margin: 1.5rem 0;
-    }
-    
-    .project-content h3 {
-        font-size: 1.25rem;
-        margin: 0.75rem 0 0.5rem 0;
-    }
-    
-    .project-content p {
-        font-size: 0.95rem;
-        line-height: 1.5;
-    }
-    
-    .project-content li {
-        font-size: 0.95rem;
-        margin: 0.5rem 0;
-        padding-left: 1.25rem;
-    }
-    
-    .tech-tag {
-        font-size: 0.85rem;
-        padding: 0.2rem 0.6rem;
-    }
-}
-
-/* Small Mobile Devices */
-@media (max-width: 480px) {
-    .project-card {
-        padding: 1rem;
-        margin: 1rem 0;
-    }
-    
-    .project-content h3 {
-        font-size: 1.1rem;
-    }
-    
-    .project-content p,
-    .project-content li {
-        font-size: 0.9rem;
-    }
-    
-    .tech-tag {
-        font-size: 0.8rem;
-        padding: 0.15rem 0.5rem;
-    }
-    
-    .tech-stack {
-        gap: 0.35rem;
-    }
-}
-</style> 
+        <h3>Technologies</h3>
+        <div class="tech-stack">
+            <span class="tech-tag">CVAT</span>
+            <span class="tech-tag">SageMaker Ground Truth</span>
+            <span class="tech-tag">Computer Vision</span>
+            <span class="tech-tag">Human-in-the-Loop</span>
+        </div>
+    </div>
+</div>

@@ -4,6 +4,54 @@
 	<meta charset="utf-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
 	<title>{% if page.title %}{{ page.title }} - {% endif %}{{ config.site_name }}</title>
+
+	{% set page_desc = page.meta.homepageDescription if page.meta and page.meta.homepageDescription else config.extra.description %}
+	<meta name="description" content="{{ page_desc }}">
+	<meta name="author" content="{{ config.extra.name }}">
+	{% if page.canonical_url %}<link rel="canonical" href="{{ page.canonical_url }}">{% endif %}
+
+	<!-- Open Graph -->
+	<meta property="og:type" content="website">
+	<meta property="og:site_name" content="{{ config.extra.name }}">
+	<meta property="og:title" content="{% if page.title and not page.is_homepage %}{{ page.title }} — {% endif %}{{ config.extra.name }}">
+	<meta property="og:description" content="{{ page_desc }}">
+	{% if page.canonical_url %}<meta property="og:url" content="{{ page.canonical_url }}">{% endif %}
+	<meta property="og:image" content="{{ config.site_url }}images/profile2.jpeg">
+	<meta property="og:image:alt" content="{{ config.extra.name }}">
+
+	<!-- Twitter -->
+	<meta name="twitter:card" content="summary_large_image">
+	<meta name="twitter:title" content="{% if page.title and not page.is_homepage %}{{ page.title }} — {% endif %}{{ config.extra.name }}">
+	<meta name="twitter:description" content="{{ page_desc }}">
+	<meta name="twitter:image" content="{{ config.site_url }}images/profile2.jpeg">
+
+	<!-- Icons & theme color -->
+	<link rel="icon" href="{{ base_url }}/favicon.svg" type="image/svg+xml">
+	<link rel="apple-touch-icon" href="{{ base_url }}/images/profile2.jpeg">
+	<meta name="theme-color" content="#f4f2ec" media="(prefers-color-scheme: light)">
+	<meta name="theme-color" content="#1b1a17" media="(prefers-color-scheme: dark)">
+
+	<!-- Structured data -->
+	<script type="application/ld+json">
+	{
+		"@context": "https://schema.org",
+		"@type": "Person",
+		"name": "{{ config.extra.name }}",
+		"jobTitle": "{{ config.extra.job_title }}",
+		"description": "{{ config.extra.description }}",
+		"url": "{{ config.site_url }}",
+		"image": "{{ config.site_url }}images/profile2.jpeg",
+		"worksFor": { "@type": "Organization", "name": "Amazon Web Services" },
+		"alumniOf": [
+			{ "@type": "CollegeOrUniversity", "name": "University of Washington Foster School of Business" },
+			{ "@type": "CollegeOrUniversity", "name": "University of Massachusetts Amherst" }
+		],
+		"sameAs": [
+			"{{ config.extra.social.linkedin }}",
+			"{{ config.extra.social.github }}"
+		]
+	}
+	</script>
 	<script>
 		// Set theme before first paint to avoid a flash of the wrong theme
 		(function() {

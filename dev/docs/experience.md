@@ -2,7 +2,14 @@
 title: Experience
 resume:
     timeline:
-      - timePeriod: "June 2025 - Present"
+      - timePeriod: "September 2026 - Present"
+        location: "Redmond, WA"
+        logo: <img src="../images/microsoft.svg" alt="Microsoft logo" height="38px" class="company-logo">
+        title: "Product Manager<br>Microsoft Security — Defender"
+        descriptions:
+        - Drive product for Microsoft Defender, advancing security that protects software across its full lifecycle — from code to runtime.
+        - Lead product work on MDASH.
+      - timePeriod: "June 2025 - September 2026"
         location: "Seattle, WA"
         logo: <img src="../images/aws.png" alt="AWS logo" height="40px" class="company-logo">
         title: "Product Manager Technical<br>AWS Security Assurance"
@@ -10,6 +17,7 @@ resume:
         - Architected a human-in-the-loop oversight framework for AI-driven compliance automation — designed intervention as a calibrated control, not a catch-all, by tracking override rates, disagreement patterns, and error categories against explicit thresholds. The framework systematically reduces human intervention as model confidence grows, building auditable trust in autonomous operation for AWS's most security-sensitive customers.
         - Built a context management system that auto-ingests product decisions, meeting notes, and Slack discussions into versioned, queryable skills — solving the context-freshness problem in agentic workflows. Live product knowledge is vended on-demand to engineering teams' AI agents via MCP, replacing stale documentation with a reliably current knowledge layer.
         - Drove compliance automation that translates AWS security posture into auditable, regulator-ready evidence — reducing the manual burden on a 40+ person org across SWE, security, TPM, and compliance functions.
+        - Selected to present at One Amazon, Amazon's internal security conference.
       - timePeriod: "August 2022 - January 2025"
         location: "Bellevue, WA"
         logo: <img src="../images/amazon.png" alt="Amazon logo" height="40px" class="company-logo">
@@ -192,12 +200,33 @@ resume:
 <div class="experience-section">
     <div class="experience-header">
         <div class="logo-container">
+            <img src="../images/microsoft.svg" alt="Microsoft logo" height="38px" class="company-logo">
+        </div>
+        <div class="title-container">
+            <h2 class="experience-title">Product Manager<br>Microsoft Security — Defender</h2>
+            <div class="meta-container">
+                <p class="experience-period">September 2026 - Present</p>
+                <p class="experience-location">Redmond, WA</p>
+            </div>
+        </div>
+    </div>
+    <div class="experience-description">
+        <ul>
+            <li>Drive product for Microsoft Defender, advancing security that protects software across its full lifecycle — from code to runtime.</li>
+            <li>Lead product work on MDASH.</li>
+        </ul>
+    </div>
+</div>
+
+<div class="experience-section">
+    <div class="experience-header">
+        <div class="logo-container">
             <img src="../images/aws.png" alt="AWS logo" height="40px" class="company-logo">
         </div>
         <div class="title-container">
             <h2 class="experience-title">Product Manager Technical<br>AWS Security Assurance</h2>
             <div class="meta-container">
-                <p class="experience-period">June 2025 - Present</p>
+                <p class="experience-period">June 2025 - September 2026</p>
                 <p class="experience-location">Seattle, WA</p>
             </div>
         </div>
@@ -207,6 +236,7 @@ resume:
             <li>Architected a human-in-the-loop oversight framework for AI-driven compliance automation — designed intervention as a calibrated control, not a catch-all, by tracking override rates, disagreement patterns, and error categories against explicit thresholds. The framework systematically reduces human intervention as model confidence grows, building auditable trust in autonomous operation for AWS's most security-sensitive customers.</li>
             <li>Built a context management system that auto-ingests product decisions, meeting notes, and Slack discussions into versioned, queryable skills — solving the context-freshness problem in agentic workflows. Live product knowledge is vended on-demand to engineering teams' AI agents via MCP, replacing stale documentation with a reliably current knowledge layer.</li>
             <li>Drove compliance automation that translates AWS security posture into auditable, regulator-ready evidence — reducing the manual burden on a 40+ person org across SWE, security, TPM, and compliance functions.</li>
+            <li>Selected to present at One Amazon, Amazon's internal security conference.</li>
         </ul>
     </div>
 </div>

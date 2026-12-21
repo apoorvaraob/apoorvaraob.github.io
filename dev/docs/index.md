@@ -1,7 +1,7 @@
 ---
 title: Home
 isHomepage: true
-homepageDescription: 'AI Product Manager with a decade of engineering experience shipping ML systems at Amazon and AWS. I translate complex AI/ML capabilities into products that scale — from shelf-recognition computer vision generating $8.8MM in incremental value, to human-in-the-loop compliance automation trusted by AWS''s most security-sensitive customers. An MBA graduate from the University of Washington Foster School of Business, I pair deep technical fluency with strategic product thinking to build secure, impactful AI products.'
+homepageDescription: 'AI Product Manager on Microsoft Defender, with a decade of engineering experience shipping ML systems at Amazon and AWS. I translate complex AI/ML and security capabilities into products that scale — from shelf-recognition computer vision generating $8.8MM in incremental value, to human-in-the-loop compliance automation for security-sensitive customers. An MBA graduate from the University of Washington Foster School of Business, I pair deep technical fluency with strategic product thinking to build secure, impactful products.'
 ---
 
 <p class="home-label">Selected impact</p>
@@ -34,8 +34,8 @@ homepageDescription: 'AI Product Manager with a decade of engineering experience
 <p class="home-label">Focus areas</p>
 
 <ul class="home-focus">
+    <li>🛡️ Cloud &amp; code-to-runtime security</li>
     <li>🤖 AI/ML product strategy &amp; 0→1 discovery</li>
-    <li>🛡️ Human-in-the-loop oversight &amp; model evaluation</li>
-    <li>☁️ Cloud security &amp; compliance automation</li>
+    <li>🔍 Human-in-the-loop oversight &amp; model evaluation</li>
     <li>📊 Data-driven decision making</li>
 </ul>

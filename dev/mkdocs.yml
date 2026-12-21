@@ -1,7 +1,7 @@
 site_name: Apoorva Rao
 site_url: https://apoorvaraob.github.io/
 site_author: Apoorva Rao Balevalachilu
-site_description: 'Apoorva Rao Balevalachilu — AI Product Manager bridging deep technical fluency with product strategy. A decade shipping ML systems at Amazon and AWS, now building secure, impactful AI products.'
+site_description: 'Apoorva Rao Balevalachilu — AI Product Manager on Microsoft Defender, bridging deep technical fluency with product strategy across a decade at Amazon, AWS, and Microsoft.'
 nav:
   - Home: 'index.md'
   - Experience: 'experience.md'
@@ -13,7 +13,7 @@ nav:
 extra:
   name: Apoorva Rao Balevalachilu
   job_title: AI Product Manager
-  description: 'AI Product Manager bridging deep technical fluency with product strategy — a decade shipping ML systems at Amazon and AWS.'
+  description: 'AI Product Manager on Microsoft Defender, bridging deep technical fluency with product strategy across a decade at Amazon, AWS, and Microsoft.'
   pronunciation: uh·poor·vaa rao bah·lay·vah·luh·chi·lu
   degree: MBA, University of Washington Foster School of Business, <br/> MS in Computer Science, University of Massachusetts Amherst
   social:

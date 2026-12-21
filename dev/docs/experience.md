@@ -8,7 +8,7 @@ resume:
         title: "Product Manager<br>Microsoft Security — Defender"
         descriptions:
         - Drive product for Microsoft Defender, advancing security that protects software across its full lifecycle — from code to runtime.
-        - Lead product work on MDASH.
+        - Lead product for MDASH, Microsoft's multi-model agentic code-scanning system — applying LLMs to assess which code vulnerabilities are genuinely exploitable, surfacing real risk instead of signature-based noise.
       - timePeriod: "June 2025 - September 2026"
         location: "Seattle, WA"
         logo: <img src="../images/aws.png" alt="AWS logo" height="40px" class="company-logo">
@@ -213,7 +213,7 @@ resume:
     <div class="experience-description">
         <ul>
             <li>Drive product for Microsoft Defender, advancing security that protects software across its full lifecycle — from code to runtime.</li>
-            <li>Lead product work on MDASH.</li>
+            <li>Lead product for MDASH, Microsoft's multi-model agentic code-scanning system — applying LLMs to assess which code vulnerabilities are genuinely exploitable, surfacing real risk instead of signature-based noise.</li>
         </ul>
     </div>
 </div>

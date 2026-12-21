@@ -1,7 +1,7 @@
 ---
 title: Home
 isHomepage: true
-homepageDescription: 'Product Manager on Microsoft Defender, building AI-driven security that protects software from code to runtime. Over the past decade I have shipped ML systems across Amazon, AWS, and Microsoft — from computer vision in fulfillment centers to human-in-the-loop oversight for autonomous compliance. With an MBA from UW Foster and deep engineering roots, I turn hard AI and security problems into products teams can trust.'
+homepageDescription: 'I specialize in bridging the gap between cutting-edge research and practical product applications. My expertise lies in harnessing AI technologies and driving product development through technical expertise, cross-functional collaboration, and the delivery of impactful and secure solutions. Committed to pushing boundaries and optimizing processes while maintaining a focus on security, I am passionate about enhancing customer experiences through innovation.'
 ---
 
 <p class="home-label">Selected impact</p>

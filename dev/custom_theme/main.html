@@ -16,18 +16,18 @@
 	<meta property="og:title" content="{% if page.title and not page.is_homepage %}{{ page.title }} — {% endif %}{{ config.extra.name }}">
 	<meta property="og:description" content="{{ page_desc }}">
 	{% if page.canonical_url %}<meta property="og:url" content="{{ page.canonical_url }}">{% endif %}
-	<meta property="og:image" content="{{ config.site_url }}images/profile2.jpeg">
+	<meta property="og:image" content="{{ config.site_url }}images/profile3.jpg">
 	<meta property="og:image:alt" content="{{ config.extra.name }}">
 
 	<!-- Twitter -->
 	<meta name="twitter:card" content="summary_large_image">
 	<meta name="twitter:title" content="{% if page.title and not page.is_homepage %}{{ page.title }} — {% endif %}{{ config.extra.name }}">
 	<meta name="twitter:description" content="{{ page_desc }}">
-	<meta name="twitter:image" content="{{ config.site_url }}images/profile2.jpeg">
+	<meta name="twitter:image" content="{{ config.site_url }}images/profile3.jpg">
 
 	<!-- Icons & theme color -->
 	<link rel="icon" href="{{ base_url }}/favicon.svg" type="image/svg+xml">
-	<link rel="apple-touch-icon" href="{{ base_url }}/images/profile2.jpeg">
+	<link rel="apple-touch-icon" href="{{ base_url }}/images/profile3.jpg">
 	<meta name="theme-color" content="#f4f2ec" media="(prefers-color-scheme: light)">
 	<meta name="theme-color" content="#1b1a17" media="(prefers-color-scheme: dark)">
 
@@ -40,7 +40,7 @@
 		"jobTitle": "{{ config.extra.job_title }}",
 		"description": "{{ config.extra.description }}",
 		"url": "{{ config.site_url }}",
-		"image": "{{ config.site_url }}images/profile2.jpeg",
+		"image": "{{ config.site_url }}images/profile3.jpg",
 		"worksFor": { "@type": "Organization", "name": "Microsoft" },
 		"alumniOf": [
 			{ "@type": "CollegeOrUniversity", "name": "University of Washington Foster School of Business" },
@@ -95,7 +95,7 @@
 	{% if page and page.meta and page.meta.isHomepage %}
 	<header class="header">
 		<div class="profile-container">
-			<img class="profile-photo" src="{{ base_url }}/images/profile2.jpeg" alt="Apoorva Rao">
+			<img class="profile-photo" src="{{ base_url }}/images/profile3.jpg" alt="Apoorva Rao Balevalachilu">
 			<h1>{{ config.extra.name }}</h1>
 			{% if config.extra.pronunciation %}
 			<div class="pronunciation">{{ config.extra.pronunciation }}</div>

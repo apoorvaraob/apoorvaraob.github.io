@@ -281,8 +281,19 @@ blockquote {
   margin: 0 0 0.5rem;
   font-weight: 400;
   letter-spacing: 0.01em;
-  animation: heroFadeUp 0.8s ease-out both;
+  animation: heroFadeUp 0.8s ease-out both; /* fallback when JS/split is off */
 }
+
+/* Split-word reveal (JS wraps each word in .rw; replaces the block fade) */
+.header h1[data-split] { animation: none; }
+.header h1 .rw {
+  display: inline-block;
+  opacity: 0;
+  transform: translateY(0.5em);
+  transition: opacity 0.6s ease, transform 0.7s cubic-bezier(0.2, 0.7, 0.2, 1);
+  will-change: opacity, transform;
+}
+.header h1.in .rw { opacity: 1; transform: translateY(0); }
 
 .header .pronunciation {
   font-family: 'Lora', Georgia, serif;
@@ -734,6 +745,7 @@ h2.reveal-heading.visible::after {
   line-height: 1.1;
   color: var(--accent);
   display: block;
+  font-variant-numeric: tabular-nums; /* steady width while counting up */
 }
 .stat-label {
   font-family: 'Lora', Georgia, serif;
@@ -821,7 +833,34 @@ h2.reveal-heading.visible::after {
   }
   h2.reveal-heading::before,
   h2.reveal-heading::after { flex-basis: 32px !important; }
+  /* Show the hero heading immediately if words were split before the toggle */
+  .header h1 .rw { opacity: 1 !important; transform: none !important; }
 }
+
+/* =============================================================
+   Reading-progress bar
+   ============================================================= */
+.scroll-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 3px;
+  width: 100%;
+  transform: scaleX(0);
+  transform-origin: 0 50%;
+  background: var(--accent);
+  z-index: 2000;
+  pointer-events: none;
+  will-change: transform;
+}
+
+/* =============================================================
+   Native cross-document page transitions (Chromium 126+;
+   ignored elsewhere, and the browser skips it under reduced-motion)
+   ============================================================= */
+@view-transition { navigation: auto; }
+::view-transition-old(root),
+::view-transition-new(root) { animation-duration: 0.35s; }
 
 /* =============================================================
    Content component layout — Skills + Projects
